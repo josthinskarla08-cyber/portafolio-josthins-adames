@@ -2,6 +2,10 @@
 
 Portafolio web profesional, estático y responsive para presentar el perfil académico, técnico y laboral de Josthins Adames. Está construido con HTML, CSS y JavaScript puro, sin dependencias ni proceso de compilación.
 
+## Sitio publicado
+
+<https://portafolio-josthins-adames.vercel.app/>
+
 ## Vista local
 
 Abre el archivo `index.html` directamente en el navegador.
@@ -106,7 +110,3 @@ git push
 - Proyecto Frias Racing Industry: <https://github.com/josthinskarla08-cyber/frias-racing-industry>
 - Correo: `josthinskarla08@gmail.com`
 - WhatsApp: <https://wa.me/18293662113>
-
-## Nota para publicación final
-
-Cuando tengas la URL definitiva del sitio, puedes agregarla como `og:url` en `index.html` para mejorar la vista previa al compartir el enlace en redes profesionales.
